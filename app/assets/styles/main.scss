@@ -1,0 +1,57 @@
+@use 'vuetify/settings';
+
+// Global styles
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.v-application {
+  min-height: 100vh;
+}
+
+// File upload dropzone styles
+.dropzone {
+  border: 2px dashed rgba(var(--v-theme-primary), 0.5);
+  border-radius: 8px;
+  padding: 32px;
+  text-align: center;
+  transition: all 0.2s ease;
+  cursor: pointer;
+
+  &:hover,
+  &.drag-over {
+    border-color: rgb(var(--v-theme-primary));
+    background-color: rgba(var(--v-theme-primary), 0.05);
+  }
+
+  &.drag-over {
+    transform: scale(1.01);
+  }
+}
+
+// Progress indicator gradient
+.quality-gradient {
+  background: linear-gradient(90deg, #f44336 0%, #ffeb3b 50%, #4caf50 100%);
+  border-radius: 4px;
+  height: 24px;
+  position: relative;
+}
+
+.quality-indicator {
+  position: absolute;
+  top: -8px;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 40px;
+  background: #000;
+  border-radius: 2px;
+}
+
+// Stepper customization
+.v-stepper-item {
+  .v-stepper-item__avatar {
+    font-size: 0.875rem !important;
+  }
+}
